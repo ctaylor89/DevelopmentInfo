@@ -1253,7 +1253,7 @@ Purchases of PP&E signal that management has faith in the long-term outlook and 
 When the business buys new PP&E, it's a good sign that they are confident about the future of the business.
 
 When you check a balance sheet, you'll find a line for PP&E in the assets section. This line shows the total value of the 
-business's long-term asset. The chart of accounts has different accounts for each type of PP&E, so everything is nicely 
+business's long-term assets. The chart of accounts has different accounts for each type of PP&E, so everything is nicely 
 organized between the balance sheet and the chart of accounts.
 
 *************
@@ -1278,7 +1278,8 @@ The amount of depreciation that can be taken over each accounting period is dete
 Spreading the expense of purchasing high-value assets over time helps spread out tax obligations over time as well. 
 
 If the business purchased a forklift, each year the forklift's value on the books will decrease a little bit. The value of the 
-forklift after decreasing its value each year is called the book value, and it will keep going down until it reaches zero.
+forklift after decreasing its value each year is called the book value, and the book value will keep going down until it 
+reaches zero.
 
 Depreciation Schedule.	* Item description and useful life
 Year	Depreciation expense	Accumulated depreciation	Book value
@@ -1290,7 +1291,7 @@ Year 3		$2,000.00			$6,000.00					$6,000.00
 Year 6		$2,000.00			$12,000.00					$0.00
 
 Book value = Initial value - Accumulated depreciation 
-In normal bookkeeping discussions: Book Value ≈ Net Book Value
+In normal bookkeeping discussions: Book Value ≈ Net Book Value		* ≈ means same as.
 ---
 If a forklift is purchased for $12,000 and has a straight line annual depreciation of $2000 over 6 years, the correct journal 
 entry to record the annual depreciation expense is:

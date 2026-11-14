@@ -1,7 +1,7 @@
 ﻿Functions_
 Hot_Keys
 How_to_do_certain_operations_in_excel
-Operations_In_Excel
+How_to_do_certain_operations_in_excel
 Operations_In_Excel_Commonly_Used
 Tutorial_Links
 
@@ -40,6 +40,7 @@ Hot_Keys
 Format Cells: Ctrl + 1
 Toggle Filter: Ctrl + Shift + L
 Add a Total Row to a Table: Ctrl + Shift + T	*specifically an Excel Table feature
+Insert a Function: Shift + F3
 ----------------------------------------------------------------
 Tutorial_Links
 
@@ -49,7 +50,7 @@ https://www.youtube.com/watch?v=AxA384om0lQ
 Master Data Analysis on Excel in Just 10 Minutes
 https://www.youtube.com/watch?v=_g5roKHj95o
 ----------------------------------------------------------------
-Operations_In_Excel
+How_to_do_certain_operations_in_excel
 
 Insert a table:  Insert -> Table icon or Cntrl-T
 Convert back to normal range: Click in table -> Table Tools -> Design Tab -> Convert to Range
@@ -62,9 +63,13 @@ This is often easier if you're moving a column a long distance:
 ----------------------------------------------------------------
 Operations_In_Excel_Commonly_Used
 
-Move columns: Click on column header -> Drag to new location
+Method 1 — Cut and Insert (recommended)
+Use Ctrl + X → Insert Cut Cells.
+Less likely that you'll accidentally overwrite data than dragging and dropping a column.
+
 Align all columns: Select all columns -> Home Tab -> Alignment group -> Align Left / Center / Right
 Size all columns: Select all columns -> Home Tab -> Cells group -> Format -> AutoFit Column Width
+
 Sort data by a column: Select a cell in the column you want to sort by -> Data Tab -> Sort A-Z or Sort Z-A
 Filter a column:
 	Click anywhere inside your data.
@@ -88,8 +93,8 @@ Select a range of data and practice the following operations:
 8. Filter data by a column
 9. Use SUM function to calculate total of a column
 10. Use SUMIF function to calculate total based on a condition
-11. Use XLOOKUP to find a value in a table
-12.
+11. Use SUMIFS function to calculate total based on a multiple conditions
+12. Use XLOOKUP to find a value in a table
 ----------------------------------------------------------------
 Functions_
 
@@ -99,7 +104,7 @@ Excel Shortcut to Insert a Function: Shift + F3
 	Criteria range → The cells used to check for the condition.
 	Criteria → The rule Excel uses (e.g., "Apples", ">100", "North").
 	Sum range → The cells being summed if the condition is met.
-				*If omitted, Excel sums the range itself 
+				*If omitted, Excel sums the whole column of the column to be summed. 
 
 Examples:  =SUMIF(C2:C13,"BL7",B2:B13)
 ---
@@ -112,4 +117,3 @@ Examples:  =SUMIF(C2:C13,"BL7",B2:B13)
 
 
 ----------------------------------------------------------------
-How_to_do_certain_operations_in_excel
