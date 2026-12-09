@@ -1,5 +1,5 @@
+Accounts_Payable_Process
 Viewing_Items_in_QuickBooks
-
 
 -------------------------------------------------------------------------------------
 QuickBooks Task Practice	For practice and quick lookup
@@ -25,6 +25,54 @@ Bills list: Expenses > Bills
 bank
 
 -------------------------------------------------------------------------------------
+Accounts_Payable_Process
 
+* In a typical Accounts Payable workflow, you do not enter the vendor's invoice into QuickBooks separately and then 
+create a bill. The bill is the record of the vendor invoice.
+
+Standard A/P Process
+Receive the vendor's paper invoice (or PDF invoice).
+Review and approve the invoice according to company procedures.
+In QuickBooks Online, create a Bill:
+	Select the vendor. Enter the invoice number, invoice date and due date.
+	Enter the expense account or item details, then save the bill.
+
+When payment is due:
+	Select the bill
+	Record the payment
+
+When you create the bill:
+	Expense (or Asset)	 Debit
+	Accounts Payable	 Credit
+
+Many A/P clerks keep the paper invoice (or scanned PDF) as supporting documentation and enter its information directly 
+into the Bill screen.
+Some companies also:
+	Scan and attach the invoice PDF to the bill in QuickBooks.
+	Stamp the paper invoice "Entered" or "Paid" to prevent duplicate entry.
+
+QuickBooks Online Certification Tip
+Ask yourself: "Has the vendor been paid yet?"
+	No ? Create a Bill.
+	Yes ? Record an Expense, Check, or Bill Payment (depending on the situation).
+
+For Accounts Payable work, most vendor invoices are entered as Bills, because the company owes the money but hasn't paid it yet.
 
 -------------------------------------------------------------------------------------
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

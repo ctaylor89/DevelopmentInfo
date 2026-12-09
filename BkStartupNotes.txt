@@ -4732,7 +4732,10 @@ Another name for an income statement in accounting is the Profit and Loss Statem
 ---
 Vendor vs. Supplier. While often used interchangeably, these two terms differ in the business world: Vendors sell ready-made, 
 finished goods or services, often focusing on the end transaction with customers or businesses. Suppliers typically provide the 
-raw materials or parts that manufacturers need to create finished products.
+raw materials or parts that manufacturers need to create finished products or to provide a service.
+
+For bookkeeping and Accounts Payable, the terms are often used interchangeably because both are entities that your company owes 
+money to and must manage through invoices, payments, and vendor records.
 ---
 An invoice is a document that a business sends to a customer to request payment for goods or services that have already 
 been provided.
@@ -5308,13 +5311,59 @@ Use this decision flow:
 	Something paid ahead of time						Prepaid Asset
 	Something you owe (tax, payroll, deposits)			Liability
 ---
+In bookkeeping, the terms Sales, Income, and Revenue are often used interchangeably, depending on how the company's Chart of 
+Accounts is configured.
 
+In QuickBooks Online, when you create an invoice, you typically select a Product/Service item.
+That item is associated with an income account in the Chart of Accounts
 
+Remember these relationships:
+- Revenue is the general accounting term for money earned from business activities.
+- Sales is a common name for a revenue account, particularly for businesses selling products.
+- Income is another common account name for revenue earned.
+One additional distinction: Net income is not the same as revenue.
+Net Income = Revenue - Expenses
+---
+In the chart of accounts, the account type for revenue is Income. 
+Account Type determines where the account appears on financial statements.
+Detail Type provides additional categorization but does not affect the financial statements.
 
+Use sub-accounts to create cleaner reports.
+Example:
+	Utilities Expense (parent)
+	Electricity Expense (sub-account)
+	Gas Expense (sub-account)
+	Water Expense (sub-account)
 
+A common QuickBooks Online best practice is to search the Chart of Accounts before creating a new account.
+Method 1: Use the Search Box (Most Common)
+	Go to ⚙️ Gear → Chart of Accounts.
+	Locate the Search field above the account list.
+	Type part of the account name you're looking for.
+		Example: Enter "utilities" instead of the full name.
+			This helps find accounts such as:
+			Utilities Expense
+			Utilities - Water
+			Utilities - Electric
+Method 2: Sort by Name
+	Open the Chart of Accounts.
+	Click the Name column heading.
+	Review similar account names alphabetically.
+Method 3: Filter by Account Type
+	If you're looking for a specific type of account:
+		Select Filter.
+		Choose an Account Type (Expense, Income, Asset, etc.).
+		Review the filtered list.
+--
+Before creating a new account, ask:
+	Does an account with a similar name already exist?
+	Can I use an existing account instead?
+	Would a sub-account be better than creating a brand-new account?
 
-
-
+For example, before creating "Internet Expense", check whether:
+	Utilities Expense already exists
+	Telephone & Internet Expense already exists
+Internet Expense should be a sub-account under Utilities
 
 *** End_Of_Random_Notes_Accounting_Bookkeeping
 ---------------------------------------------------------------

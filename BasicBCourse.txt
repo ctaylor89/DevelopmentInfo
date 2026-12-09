@@ -2,6 +2,8 @@
 **** Start recording part 4 here ********
 **** Start recording part 5 here ********
 **** Start recording part 6 here ********
+**** Start recording part 7 here ********
+
 ------------------------------------------------------
 As a bookkeeper, you will be expected to fulfill the following responsibilities.
 
@@ -905,10 +907,29 @@ The Balance Sheet would show:
 Note: Many small businesses do not use Doubtful account or Accounts uncollectible. They often leave the amount in Accounts 
 receivable and run aging reports regularly.
 ---
+In bookkeeping, writing down an unpaid invoice means reducing the amount a customer owes because you no longer expect to 
+collect the full original amount. How this affects the books depends on whether the business uses accrual or cash accounting.
+
+If the business uses accrual accounting, the write-down will be reflected in the financial statements as a reduction in revenue 
+and an increase in bad debt expense. This means that the business will recognize the loss in the period it occurs, even if the 
+cash has not yet been received.
+
+If the business uses cash accounting, the write-down will not be reflected in the financial statements until the cash is 
+actually received. This means that the business will not recognize the loss until it has been realized.
+
+How does this affect the accounting records?
+Assuming the $300 reduction is treated as a sales allowance, the accounting entry would be:
+	Account								Debit	Credit
+	Sales Allowances (contra-revenue)	$300	
+	Accounts Receivable							$300
+
+One important distinction: If the reason for the reduction is that the customer cannot pay, rather than a pricing adjustment or 
+billing dispute, the reduction may need to be treated as bad debt expense instead of a sales allowance.
+
 You have the options to write off or write down unpaid invoices or create a credit memo. If there’s sales tax involved, then 
 you should definitely use the credit memo approach. If the business uses a credit memo to reverse the unpaid sale, it may also 
 reverse the associated sales tax. The credit memo can provide the accounting documentation needed to adjust the sales tax 
-liability, subject to applicable tax rules in your jurisdiction. 
+liability, subject to applicable tax rules in your jurisdiction.
 
 If the business decides to write it off an unpaid invoice that was not paid remember that if it is an old invoice, do not go in 
 and void it. Because if you do, you are actually changing transactions from a prior period (which is really bad). It is best to 
@@ -962,16 +983,30 @@ Direct Write-Off
 - Debit: Bad Debt Expense
 - Credit: Accounts Receivable
 
-Allowance Method — Initial Estimate
+Allowance Method — * Initial Estimate
 - Debit: Bad Debt Expense
 - Credit: Allowance for Doubtful Accounts
 
-Allowance Method — Actual Write-Off
-- Debit: Allowance for Doubtful Accounts
+Allowance Method — * Actual Write-Off
+- Debit: Allowance for Doubtful Accounts		* A contra-asset
 - Credit: Accounts Receivable
 
 * Concentrate on understanding the Allowance Method, particularly the role of Allowance for Doubtful Accounts as a contra-asset. 
 This is an important concept when learning Accounts Receivable, adjusting entries, and month-end financial reporting.
+---
+Is the direct write-off method required for income tax purposes when specific accounts are considered uncollectible?
+Yes, generally. For U.S. federal income tax purposes, businesses use the specific charge-off method to deduct business bad debts.
+However, there is an important distinction between the direct write-off method used in bookkeeping and the tax rules for 
+deducting bad debts.
+
+The IRS generally requires a business to identify specific uncollectible debts rather than deducting an estimated allowance for 
+doubtful accounts.
+---
+What is the difference between the net realizable value of accounts receivable and the gross amount of accounts receivable?
+The difference is that gross accounts receivable is the total amount customers owe the business, while net realizable value 
+(NRV) is the amount the business expects to actually collect.
+
+Net realizable value accounts for the possibility that some customers will not pay their outstanding balances.
 ---
 When paying back a loan, what side of the T-account is the interest expense recorded on? 
 A: The interest expense is recorded on the debit side of the T-account. This is because interest expense is an expense account, 
@@ -1478,25 +1513,98 @@ out. They may record any gain as other income and any loss as other expense. Add
 represents the amount the business expects to receive when selling or disposing of the asset at the end of its useful life.
 ---
 Impact of common property, plant, and equipment (PP&E) entries
+---
+FIFO formula for calculating COGS
+Under the First In, First Out (FIFO) inventory valuation method, the Cost of Goods Sold (COGS) is calculated by assigning the 
+oldest inventory costs to the units sold first. The general formulas are:
+	COGS = Beginning Inventory + Purchases - Ending Inventory   
+		*Purchases are the costs of acquiring additional inventory during the period.
+	Ending Inventory = 200 X $15 = $3,000
 
 
+-----------------------------------------------------
+Exam Questions that need to be answered:
 
+Which of the following are considered the five main account types in accounting?
+1. Assets: Resources owned by the business (e.g., cash, inventory, equipment).
+2. Liabilities: Obligations owed to external parties (e.g., loans, accounts payable).
+3. Equity: Owner's claim on the assets after liabilities are deducted (e.g., owner's capital, retained earnings).
+4. Revenues: Income generated from normal business operations (e.g., sales revenue, service income).
+5. Expenses: Costs incurred to generate revenues (e.g., rent, utilities, COGS).
+---
+Which of the following are considered current assets?
+1. Cash
+2. Accounts Receivable
+3. Inventory
+4. Prepaid Expenses
+5. Short-term Investments
+6. Marketable Securities
+7. Other liquid assets that can be converted to cash within a year or one operating cycle, whichever is longer.
 
+* Long-term assets are assets that are expected to provide economic benefits to a business for more than one year. Examples of 
+long-term assets include property, plant, and equipment (PP&E), intangible assets (like patents and trademarks), long-term 
+investments, and other assets that are not expected to be converted into cash or used up within a year.
 
+* Assets are resources owned by a business that have economic value and can provide future benefits. They can be classified into 
+current assets (expected to be converted to cash or used up within a year) and long-term assets (expected to provide benefits 
+for more than a year).
+---
+Select all accounts that have a natural debit balance:
+*Inventory*, Accounts Receivable, Prepaid Expenses, Equipment, Cash, Depreciation Expense, Cost of Goods Sold (COGS), Rent Expense, 
+Utilities Expense, Salaries Expense, Supplies Expense, Insurance Expense, Interest Expense.
 
+A business received a $1000 dollar loan from a bank and signed a promissory note. Which of the following journal entries 
+would be correct to record this transaction?
+Account				Debit		Credit
+Cash				$1000
+Notes Payable					$1000
+---
+For a cash sale for $5500 which includes a ($500) 10% tax: Debit Cash for $5500, Credit Sales Revenue $5000 
+and Credit Sales Tax Payable for $500.
 
+For a credit card sale for $4950 which includes a ($450) 10% tax: Debit Accounts Receivable for $4950, 
+Credit Sales Revenue for $4500, and Credit Sales Tax Payable for $450.
+---
+Notes receivable are long-term assets, while accounts receivable are current assets.
+Notes receivable are interest-bearing assets, while accounts receivable are non-interest-bearing assets.
+---
+What is the journal entry to record the purchase of $500 of inventory on account?
+Account				Debit		Credit
+Inventory			$500
+Accounts Payable				$500
+---
+A customer who owes $100,000 is unable to pay, so the account is converted to a note receivable. What is the journal 
+entry to record a promisary note for $100,000 with a 5% penalty fee at this point?
 
+Account						Debit		Credit
+Accounts Receivable						$100,000
+Notes Receivable			$105,000
+Penalty Revenue							$5,000
+---
+**** Start recording part 7 here ********
+Financial analysis—The bookkeeper's role
 
+Financial analysis involves reviewing and comparing a business's financial performance over time. It allows business owners to:
 
+Monitor the financial health and performance of the business
+Identify potential risks and opportunities
+Make financial decisions and plans
 
+Financial analysis considers this equation in a holistic way:
+	How is the business doing this month versus last month?
+	What is going well versus where are adjustments or improvements needed?
 
+Bookkeepers need to know where to find answers to financial questions and understand how all the financial statements are 
+interconnected. They should also understand how making changes in one area can impact the numbers in other statements. 
 
+A bookkeeper is responsible for maintaining accurate financial records, such as recording and verifying daily financial data. 
+They ensure financial reports are accurate and summarize information for the accountant, as well as the business owners 
+and stakeholders. 
 
-1. **Assets**: Resources owned by the business (e.g., cash, inventory, equipment).
-2. **Liabilities**: Obligations owed to external parties (e.g., loans, accounts payable).
-3. **Equity**: Owner's claim on the assets after liabilities are deducted (e.g., owner's capital, retained earnings).
-4. **Revenues**: Income generated from normal business operations (e.g., sales revenue, service income).
-5. **Expenses**: Costs incurred to generate revenues (e.g., rent, utilities, COGS).
+An accountant uses the reports and information provided by the bookkeeper to analyze, interpret, and evaluate the financial 
+health of a business.  This financial analysis enables the business to make informed data-driven decisions. Accountants 
+typically have a degree and/or certifications to provide financial and tax advice.
+
 
 
 
