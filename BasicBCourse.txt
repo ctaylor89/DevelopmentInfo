@@ -1605,12 +1605,50 @@ An accountant uses the reports and information provided by the bookkeeper to ana
 health of a business.  This financial analysis enables the business to make informed data-driven decisions. Accountants 
 typically have a degree and/or certifications to provide financial and tax advice.
 
+In bookkeeping, recording a transaction and posting a transaction are closely related, but they are not necessarily the same 
+activity. Recording means entering the details of a financial transaction into the accounting system.
+Posting means applying the transaction to the appropriate accounts in the General Ledger so that the account balances and 
+financial reports reflect it.
 
+In the 2nd step of the accounting cycle, you will reconcile the books. This is the process of verifying the data (in your 
+accounting software or ledger) against a trusted source.
 
+In the 6th step of the accounting cycle, you will examine financial statements to: 
 
+Understand how all of the statements work together to create a holistic picture of the financial state of a business.
+Look for overall financial trends and provide statements to accountants for in-depth analysis. This helps accountants 
+assess the business's financial health and provide accurate guidance and recommendations.
+Use the financial statements to compare expenses against the budget and ensure the business is on track. 
+Calculate ratios to assess the health of the business in terms of several metrics: liquidity, profitability, efficiency, 
+and solvency.
 
+Accountants track business transactions and financial records and use that information to assess the health of a business so 
+you can make data-driven  decisions about your business.
 
+Bookkeepers record, check accuracy, and summarize day-to-day financial data.
 
+Book Balance is the balance of an account in the books of a business. It is the amount that is recorded in the accounting 
+records for a specific account. The book balance is used to reconcile the account with other records, such as bank statements 
+or vendor invoices. 
+
+Another term for book balance is ledger balance. 
+
+---
+Benefits of reconciliation
+Besides ensuring that a business's records are accurate and up to date, there are many other benefits of reconciliation. 
+•Ensure accurate books for tax filing
+•Realistic view of the business's financial state
+•Identify and fix recording errors
+•Investigate possible fraud
+
+•Manage accounts receivable/accounts payable
+•Track cash flow
+•Investigate possible fraud
+•Manage accounts receivable/accounts payable
+•Track cash flow
+---
+
+* Left off at: The process for a reconciliation
 
 
 
