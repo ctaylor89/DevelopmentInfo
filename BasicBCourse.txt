@@ -1647,6 +1647,103 @@ Besides ensuring that a business's records are accurate and up to date, there ar
 •Manage accounts receivable/accounts payable
 •Track cash flow
 ---
+Make any adjustments needed and mark the reconciliation as complete
+
+Research unreconciled items and delete or correct inaccurate transactions.
+If you cannot find an error, and if the amount is less than the threshold set by your client or their accountant, you can make 
+the adjustment to the reconciliation adjustment account. If it is greater than the threshold set by your client or their 
+accountant, you need to keep searching until you find it.
+---
+The Reconciling Invoices process for accounts receivable ensures that the invoices that were issued by a business match the 
+corresponding payments being received. This process helps maintain accurate accounts receivable and tracks outstanding balances. 
+
+Sometimes businesses sell items or services on credit and send out invoices to be paid by a certain date. As a bookkeeper, you 
+will track those out going invoices, but in this case there is no external entity, such as a bank, that is sending a statement 
+that you can reconcile against. So instead, you will run an Accounts Receivable report. The Accounts Receivable is a report of 
+all open invoices that have not yet been paid.
+---
+Are the names "Invoices" and "Bills" interchangeable? 
+
+Professional bookkeeping tip: A vendor may call its document an invoice, but when your business enters that document into 
+QuickBooks Online, you normally record it as a Bill. The terminology changes depending on whose accounting records you are 
+maintaining.
+---
+Invoice – Accounts Receivable (A/R)
+An invoice is a document your business sends to a customer requesting payment for products or services provided.
+
+Bill – Accounts Payable (A/P)
+A bill is a document your business receives from a vendor requesting payment for products or services purchased.
+- Your business is expected to pay money.
+- A bill creates an Accounts Payable balance.
+- A bill is considered a liability.
+- In a QuickBooks transaction, a bill is used to record an amount owed to a vendor, sometimes based on an invoice.
+
+The distinction between Bills and Invoices is particularly important when working with Accounts Payable and Accounts Receivable.
+---
+Lockbox Check Images are digital images of customer checks that a bank collects and processes on behalf of a business through 
+a service called lockbox banking.
+
+Suppose your company sends invoices to customers and asks them to mail their payments to a designated bank address.
+The process works as follows:
+1. Your customer receives an invoice from your company.
+2. The customer mails a check to a special mailing address maintained by your bank.
+3. The bank receives the check and opens the envelope.
+4. The bank scans the check and creates a digital image.
+5. The bank processes the payment and deposits the money into your company's bank account.
+6. The bank makes the check images available electronically for your bookkeeping records.
+
+The bookkeeper uses the check image and remittance information to:
+	- Verify the payment amount.
+	- Identify the customer.
+	- Determine which outstanding invoice to pay off.
+	- Record the customer payment in Accounts Receivable.
+	- Investigate discrepancies or disputed payments.
+
+How does this relate to QuickBooks Online?
+If your company uses QuickBooks Online, you would generally:
+	- Locate the bank deposit in the bank transactions feed.
+	- Match the deposit to the customer payment recorded in QuickBooks.
+	- Apply the payment to the appropriate outstanding invoice.
+	- Retain the lockbox check image as supporting documentation.
+
+A lockbox check image is supporting documentation showing that a customer issued a check and that the bank processed it.
+Think of it as an electronic copy of the original check that helps establish an audit trail for customer payments.
+---
+Disorganized or misplaced documents can lead to errors, wasted time searching for information, and missed opportunities. That's 
+why implementing a systematic approach to source document management is essential.
+
+Source documents are typically delivered monthly, quarterly, or annually, but they don’t all arrive at the same time. 
+Consider using a combination of physical and digital tools to maintain a well-organized and easily accessible repository of 
+source documents. 
+
+Whenever possible, leverage digital tools like cloud-based document management software. 
+Once you have your document management system in place, the next step is to sort and categorize your source documents. This 
+helps you quickly locate and identify relevant documents during the bookkeeping process. 
+
+Assign specific categories or tags to each document based on their nature or purpose. For example, you may create categories 
+like 'sales invoices,' 'vendor bills,' 'bank statements,' or 'travel expenses.' Digital document management software often 
+provides options to tag or label documents digitally, making it even easier to sort and filter them based on different criteria.
+---
+For tax and reconciliation purposes, you need a copy of the receipt that includes information about the purpose of the meeting, 
+and who was there.
+
+If the business is using accounting software, you can attach the photo of the receipt to the actual credit card transaction 
+in the system.
+---
+Establish a document control system, so needed items are easier to track down. Here are some ideas:
+
+Set a naming convention for all digitized files
+Re-number your documents before filing them. Some clients might take a picture of a receipt and send it to you. The filename 
+could be a set of random letters and numbers and adding that to your files as-is will make it difficult to retrieve later. 
+
+Maintain an access list and chain of custody system.
+
+Follow mandates for how long source documents must be kept. Most businesses have document retention policies that dictate how 
+long certain records need to be preserved.
+
+Not having or not being able to find source documents when you need them can lead to a lot of headaches. So follow these best 
+practices to make it easier to find and access the files you need when you need them.
+
 
 * Left off at: The process for a reconciliation
 
