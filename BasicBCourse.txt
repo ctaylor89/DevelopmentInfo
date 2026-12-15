@@ -1743,9 +1743,65 @@ long certain records need to be preserved.
 
 Not having or not being able to find source documents when you need them can lead to a lot of headaches. So follow these best 
 practices to make it easier to find and access the files you need when you need them.
+---
+Reconciliation is the process of comparing two sets of records at the end of a particular accounting period.
+
+The process for a reconciliation typically involves the following steps:
+
+1. Identify the accounts to be reconciled (e.g., bank accounts, accounts receivable, accounts payable).
+2. Gather all relevant documentation, including bank statements, invoices, receipts, and internal records.
+3. Compare the balances in your accounting records to the balances on the bank statements or other external records.
+4. Investigate and resolve any discrepancies by reviewing supporting documentation and making necessary adjustments.
+5. Document the reconciliation process, including any findings and adjustments made.
+6. Obtain approval from management or relevant stakeholders for the reconciled balances.
+
+By following these steps, you can ensure that your financial records are accurate and up-to-date.
+
+The book balance is the balance of an account in the books of a business. It is the amount that is recorded in the accounting 
+records for a specific account. The book balance is used to reconcile the account with other records, such as bank statements 
+or vendor invoices.
+
+Aside from bank and credit card accounts, what other accounts should be reconciled?
+Prepaid expenses, Accounts receivable, Accounts payable, Notes payable, Notes receivable, accruals and loan balances
+Recurring expenses like bank service charges and interest revenue (these may not be recorded in the books at the time they are 
+incurred, but they still need to be reconciled)
+
+ When recording bank service charges in the accounting books, they are typically recorded as a debit entry. The debit entry 
+ reflects an increase in the expense account associated with bank service charges. 
+ 
+ When the business receives interest income, it is recorded as a credit entry in the books. The credit entry reflects an 
+ increase in the revenue or income account associated with interest revenue. 
+
+ Ensure the books are balanced—refer to the balance sheet and remember the accounting equation.
+ If accounts are not balanced, make adjustments.
+
+ The reconciliation process consists of four steps.
+ (From Intuit)
+ 1. Gather Source Documents
+ 2. Compare accounts and/or balances
+ 3. Make adjustments needed
+ 4. Close the accounting period
+ 
+ (From AI)
+ 1. Identify the accounts to be reconciled.
+ 2. Gather all relevant documentation.
+ 3. Compare the balances.
+ 4. Investigate and resolve discrepancies.
+ ---
+ Sometimes checks that were written over previous weeks do not clear the bank as of the closing period date. These are 
+ classified as outstanding. Other times, the business deposits funds that do not clear the bank as of the closing period date. 
+ These are classified as in-transit.
+
+ In addition to looking for transactions that may not have cleared yet, also look for non-sufficient (NSF) checks. NSF checks 
+ are checks that have bounced, meaning that the check has not been paid because the issuer did not have enough money in their 
+ bank account. What should you do if there is an NSF check? Debit the accounts receivable and credit the bank account. If there 
+ is a fee associated with the NSF check, you should debit Bank Fees and credit Bank Accounts.
+ ---
+ Left Off At: Finding reconciliation errors, Lesson 4 of 8
 
 
-* Left off at: The process for a reconciliation
+
+
 
 
 
