@@ -1796,11 +1796,88 @@ incurred, but they still need to be reconciled)
  are checks that have bounced, meaning that the check has not been paid because the issuer did not have enough money in their 
  bank account. What should you do if there is an NSF check? Debit the accounts receivable and credit the bank account. If there 
  is a fee associated with the NSF check, you should debit Bank Fees and credit Bank Accounts.
- ---
- Left Off At: Finding reconciliation errors, Lesson 4 of 8
+ ---------------------------------------------------------------
+ Finding reconciliation errors
 
+ Remember: when checking for discrepancies, you need to watch for outstanding and in-transit transactions that have not cleared 
+ the bank yet, as well as any non-sufficient funds (NSF) checks.
 
+ Terms for reconciliation errors:
 
+1. Error of Commission
+Definition: Transaction recorded in the correct type of account but posted to the wrong specific or individual account.
+Example:Both Telephone Expense and Internet Expense are individual accounts within the Expense category.
+
+2. Error of Original Entry
+Definition: Original transaction amount is entered incorrectly into the accounting records.
+
+3. Error of Principle
+Definition: Transaction is recorded using an incorrect accounting principle, usually by posting it 
+to the wrong category.
+
+4. Error of Omission
+Definition: An error that occurs when a financial transaction is completely left out of the accounting records.
+
+5. Complete reversal of entries
+Transaction recorded with the debit and credit entries completely opposite to what they should have been.
+
+6. Rounding error
+Numbers were rounded that should not have been rounded.
+
+7. Compensating error
+A compensating error occurs when two or more accounting errors offset each other, making the overall 
+"accounting balance" appear correct.
+Example: Two errors cancel each other out and leave the accounting equation in balance.
+
+8. One-Sided Entry
+Definition: A one-sided entry occurs when a bookkeeping transaction is recorded with only one side of 
+the accounting entry (a debit or a credit), instead of recording both sides.
+---
+How do you fix the one sided entry? 
+When preparing a pre-adjusted trial balance, you correct a one-sided entry by identifying the missing debit or credit and 
+recording an adjusting journal entry to restore the balance.
+
+Intuit Answer: Allocate the difference in the trial balance to a reconciliation adjustment account, and then an accountant 
+will carry out an adjustment reconciliation later on.
+--
+Troubleshooting reconciliation errors. We're all human and mistakes happen
+
+1. Verify you are working with the right account.
+You are often working with multiple bank accounts, it’s an easy mistake to make. Verify the account you are trying 
+to reconcile matches the external account record.
+
+2. Look for transactions the bank has recorded but you haven’t.
+Some bank transactions are easy to overlook in the business books.
+Check:
+	• ATM withdrawals
+	• Special fees
+	• Automatic withdrawals
+	• Direct deposits
+
+3. Look for reversed transactions
+These are transactions that you entered backward. If there is only one
+error, you can look for a transaction that is equal to half the irreconcilable
+difference.
+Example: If the difference is $200, you may have entered a $100 deposit as a withdrawal or a $100 withdrawal as a deposit.
+Look for a transaction that is equal to the difference.
+If the difference is equal to the amount of another transaction, you may have incorrectly marked the transaction as cleared 
+or uncleared, or made a duplicate entry.
+
+4.Check for transposed numbers.
+Transposed numbers occur when you reverse two digits, for example,
+recording $45.89 for $45.98.
+
+5. Ask someone to check your work.
+An extra set of eyes is sometimes all it takes to find an error that you
+overlooked.
+
+6. For bank reconciliations, ask the bank to assist—this may be a free service.
+
+7. Look for multiple errors
+If you find an error and still can’t balance the account, start checking the list again from the top. For example, you may 
+discover a transposed number and then find that you entered another transaction backward or incorrectly cleared or
+uncleared a transaction.
+---
 
 
 
