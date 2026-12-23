@@ -4309,6 +4309,7 @@ the same period as the revenue from selling that product even it was paid for in
 
 Accounts receivable is an asset.
 Inventory is an asset.
+Unearned Revenue is a liability.
 
 Is sales considered an asset? No, sales is not considered an asset. Sales is a revenue account that represents the income 
 generated from the sale of goods or services. While sales contribute to a company's overall financial health, Sales do not 
@@ -4786,12 +4787,19 @@ password prompt you selected.
 
 Year-end adjustments
 Once your accounts are reviewed and reconciled, you can set the closing date in your settings.
-
+---
 Retained Earnings
 When a new fiscal year begins, QuickBooks Online automatically transfers the net income from the previous year into the Retained 
 Earnings account on the Balance Sheet. This account reflects the total of your company's income and expenses from all previous 
 years. Note: The Retained Earnings account is not the same as the retained earnings line item shown on the Balance Sheet.
 
+The Retained Earnings account is part of the accounting records. The Retained Earnings line on the Balance Sheet is how that 
+accumulated equity is presented in the financial statements. Retained Earnings are accumulated profits the company has kept 
+rather than distributed to shareholders.
+
+One bookkeeping tip: Don't confuse Retained Earnings with Current Year Net Income. Both appear in the Equity section of the 
+Balance Sheet, but they represent profits from different accounting periods.
+---
 Close your books with peace of mind. If you need to change the closing date, or forgot the password you used to lock your books, 
 don't worry. You can easily edit both.
 

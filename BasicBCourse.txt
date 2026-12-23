@@ -1840,7 +1840,7 @@ recording an adjusting journal entry to restore the balance.
 Intuit Answer: Allocate the difference in the trial balance to a reconciliation adjustment account, and then an accountant 
 will carry out an adjustment reconciliation later on.
 --
-Troubleshooting reconciliation errors. We're all human and mistakes happen
+Troubleshooting reconciliation errors. We're all human and mistakes happen.
 
 1. Verify you are working with the right account.
 You are often working with multiple bank accounts, it’s an easy mistake to make. Verify the account you are trying 
@@ -1878,6 +1878,102 @@ If you find an error and still can’t balance the account, start checking the l
 discover a transposed number and then find that you entered another transaction backward or incorrectly cleared or
 uncleared a transaction.
 ---
+There are two main methods you can use to rectify errors:
+1) Reverse the incorrect entry and create a new journal entry to accurately record the transaction.
+Or
+2) Make a single journal entry that, when combined with the original incorrect entry, corrects the error.
+
+When making the correction, include a memo or note to indicate that the entry is correcting an error from the original date. 
+This helps to provide clarity and maintain an accurate record of the correction.
+---
+While you don't need to dive into the specific details of the reconciliation process when discussing it with clients, you do 
+need to share important findings that can help them address any issues or seize opportunities for improvement.
+---
+There are four financial documents that every bookkeeper and accountant uses regularly and should be familiar with.
+1) The balance sheet
+   Long-term assets also includes unrealized gains, which are the theoretical profit that a business will receive when they sell 
+   stock, a commodity, or make a currency exchange. These must be recorded on the balance sheet until they are sold and the 
+   profit can be recorded elsewhere.
+
+   Liabilities represent what the business owes to external parties. It starts with current liabilities, which are immediate 
+   obligations such as accounts payable which keeps track of unpaid bills, and other short-term obligations such as credit 
+   cards, or lines of credit. This is followed by long-term liabilities, such as loans for larger items that will take longer 
+   than a year to repay, like equipment or vehicle loans.
+
+   The balance sheet reflects what the owners would have left if they sold all assets and paid off all debts. Regular monitoring 
+   of the balance sheet is crucial for maintaining the overall financial health of the business.
+
+2) The income statement, also referred to as the profit and loss statement (P&L)
+
+3) The statement of cash flows
+
+4) The statement of equity
+	The statement of equity shows the changes in the equity section of the balance sheet over a specific period. It includes 
+	information about:
+		- Owner contributions
+		- Distributions to owners
+		- Retained earnings
+
+These four statements are interconnected and provide valuable insights into the health, performance, and financial state of a 
+business. Bookkeepers analyze them to understand financial trends, performance indicators, and cash flow within the business.
+
+Remember, assets also include a business’s capital, which represents the monies the business uses for operations and growth. 
+This can include cash, debt, or equity.
+
+The income statement provides a snapshot of a business's financial performance during a specific time period.
+
+The statement of cash flows shows where and how cash flows into and out of a business, revealing where the money comes from and how it is used. It combines information from the balance sheet and the income statement to provide a comprehensive view of cash as it moves through the business.
+
+
+While the balance sheet can show cash on hand, the statement of cash flows also shows the source of the cash—so if that cash came from sales or from financing—and how it flowed through the business during the period.
+---
+If $200 of products are sold on account which causes account receivables to increase by $200 and the amount to be received is 
+not paid in the current accounting cycle, does that increase the net income for the current cycle?
+
+Yes. Under accrual-basis accounting, the $200 sale increases revenue and contributes to net income in the current accounting 
+period, even though the customer has not paid yet.
+
+The important distinction is that revenue is recognized when it is earned, not necessarily when cash is received.
+What happens?
+	- Accounts Receivable increases by $200 (an asset).
+	- Sales Revenue increases by $200 (revenue).
+	- The $200 revenue is included in the current period's Income Statement.
+
+So the the take away from the example is that when net income is calculated for the current period, the cash may not 
+be available to the business yet. You can get this information about the available cash flow from the statement of cash flows, 
+which shows how much cash was received during the period and how much was spent. The statement of cash flows is a separate 
+financial statement from the income statement, which shows the net income for the period.
+
+Remember this rule:
+Under accrual accounting, a sale on credit increases revenue and contributes to net income in the period the revenue is earned, 
+even if the customer pays in a later period.
+---
+There are some key terms to know from the statement of cash flows.
+Operating activities
+From the statement of cash flow, includes all cash inflows and outflows related to operating a business.
+
+Investing activities
+Part of the statement of cash flows that includes all cash inflow and outflows related to purchasing fixed assets or 
+investing in another business or venture.
+
+Financing activities
+Part of the statement of cash flows that includes owner's draws or paid-in capital.
+Note: Paid-in Capital is the money or other value that owners or shareholders contribute to a company. Paid-in capital 
+is classified as Equity on the Balance Sheet.
+When shareholders invest $10,000 in the company, the $10,000 cash received is reported as a positive cash flow under 
+Financing Activities.
+
+Net cash increase/decrease
+From the statement of cash flow, total net cash difference between the beginning and ending of the period from operating, 
+investing, and financing sections.
+
+
+
+
+
+
+
+
 
 
 
