@@ -1922,10 +1922,12 @@ This can include cash, debt, or equity.
 
 The income statement provides a snapshot of a business's financial performance during a specific time period.
 
-The statement of cash flows shows where and how cash flows into and out of a business, revealing where the money comes from and how it is used. It combines information from the balance sheet and the income statement to provide a comprehensive view of cash as it moves through the business.
+The statement of cash flows shows where and how cash flows into and out of a business, revealing where the money comes from and 
+how it is used. It combines information from the balance sheet and the income statement to provide a comprehensive view of cash 
+as it moves through the business.
 
-
-While the balance sheet can show cash on hand, the statement of cash flows also shows the source of the cash—so if that cash came from sales or from financing—and how it flowed through the business during the period.
+While the balance sheet can show cash on hand, the statement of cash flows also shows the source of the cash—so if that cash 
+came from sales or from financing—and how it flowed through the business during the period.
 ---
 If $200 of products are sold on account which causes account receivables to increase by $200 and the amount to be received is 
 not paid in the current accounting cycle, does that increase the net income for the current cycle?
@@ -1966,10 +1968,90 @@ Financing Activities.
 Net cash increase/decrease
 From the statement of cash flow, total net cash difference between the beginning and ending of the period from operating, 
 investing, and financing sections.
+---
+If the owner of a company is asking if she can afford to purchase a new multifunction copier, which statement should I 
+look at first? The first statement I should examine is the Balance Sheet.
 
+The Balance Sheet helps determine whether the company currently has sufficient financial resources to make the purchase.
 
+1. What parts of the Balance Sheet should I pay particular attention to?
+	Cash (Checking Account)	How much cash is currently available?
+	Accounts Receivable		How much money do customers still owe?
+	Accounts Payable		How much does the company owe vendors?
+	Current Liabilities		What short-term financial obligations must be paid?
+	Long-Term Debt			What existing loan obligations does the company have?
 
+2. What statement should you examine next?
+	Look at the Statement of Cash Flows.
+	This helps determine whether the business consistently generates enough cash from operations to cover its expenses and afford 
+	the purchase.
+3. What about the Income Statement?
+	Review the Income Statement to determine whether the business is profitable, but remember that profitability does not 
+	necessarily mean cash is available.
 
+If the owner of a company asks me: “So, if the income statement says I made $100,000 this year, then why isn't there 
+$100,000 in the bank?” Which statement should I look at first to best answer her question?
+
+The first statement you should examine is the Statement of Cash Flows.
+
+It is specifically designed to explain why a company's reported net income is different from the actual amount of cash in its 
+bank accounts.
+
+As a bookkeeper, you want to explain that making a profit does not necessarily mean the business has that same amount of cash 
+available.
+
+1. Start with the Statement of Cash Flows
+The Statement of Cash Flows separates cash activity into three categories:
+Category				What to look for
+Operating Activities	Cash received from customers and cash paid for operating expenses.
+Investing Activities	Cash spent purchasing equipment, vehicles, or other long-term assets.
+Financing Activities	Loan proceeds, loan repayments, shareholder investments, and owner distributions.
+Look at all three sections to understand where the company's cash went.
+
+* Loan Proceeds are the money a business receives from a lender when it borrows money through a loan. In accounting, loan proceeds 
+are classified as a Financing Activity on the Statement of Cash Flows because they represent cash received from borrowing.
+
+Every transaction impacts the Balance Sheet, the Income statement and the Statement of Cash Flows in some way.
+
+On the Balance Sheet, what is Common Stock? 
+Common Stock is an Equity account on the Balance Sheet that represents the ownership investment shareholders make in a corporation
+when they purchase shares of the company's stock. In simpler terms, Common Stock represents the portion of a corporation's 
+ownership that has been issued to shareholders.
+---------------------------------------------------------------
+Budgeting
+
+Bookkeepers usually work with input from the business owner to create a forecast or prediction of what the budget should look 
+like. This is often based on historical reports and projections provided by the business owner.
+
+A business budget is like a roadmap that helps allocate resources, set financial goals, and evaluate the business's financial 
+performance. A good business budget assigns a purpose to every dollar the business earns. It should include things like:
+	Average order revenue
+	Number of product (or inventory) orders per month
+	Billable hours for service work
+	Average payroll costs
+	Material expenses
+	Rent, mortgage, and utilities
+	Other business expenses, like marketing and advertising
+
+Another important part of working with a budget is understanding budget variance. Budget variance is the difference between the 
+projected figures in the budget and the actual performance of the business. Bookkeepers perform budget variance for two reasons. 
+
+1) The first reason is evaluation. Budget variance reports help business owners identify cash flow and spending issues. They also 
+show where the business may have overspent, which is useful for making adjustments to future spending or budgets. 
+
+2) The second reason bookkeepers perform budget variance is forecasting or prediction. A budget variance report helps create a 
+forecast of future business spending. This allows owners to predict cash flow, identify trends, and understand how much income 
+they need to generate to cover expenses and payroll for a specific period.
+
+Question a client may ask: “I budgeted $5,000 for equipment repair expenses this accounting cycle. I'm afraid I overshot that 
+amount, can you tell me what I really spent?”
+	Answer: Use the income statement to determine the amount.
+
+There are many different ways to create a budget. 
+• Many people use accounting software to create a budget, as this often includes templates to aid in the budgeting process. 
+
+• Others prefer to create a budget in a spreadsheet (like Microsoft Excel) and then merge it into a file with the income 
+statement at the end of the month so they can compare income and expenses line-by-line.
 
 
 
