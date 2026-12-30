@@ -2052,6 +2052,47 @@ There are many different ways to create a budget.
 
 • Others prefer to create a budget in a spreadsheet (like Microsoft Excel) and then merge it into a file with the income 
 statement at the end of the month so they can compare income and expenses line-by-line.
+---------------------------------------------------
+Statement of Cash Flows and Accounts Receivable (A/R)
+
+A decrease in Accounts Receivable (A/R) generally increases operating cash flow and contributes positively to the company's 
+available cash.
+
+Conversely, an increase in A/R can indicate that the company is selling more on credit, which may temporarily boost sales 
+figures but can strain cash flow if customers delay payments.
+
+Under the indirect method, a decrease in Accounts Receivable is added to net income when calculating cash flow from operating 
+activities.
+	Operating Activities				Amount
+	Net Income							$20,000
+	Decrease in Accounts Receivable		+$4,000
+	Adjusted Operating Cash Flow		$24,000
+
+Remember this bookkeeping rule
+Decrease in A/R
+Customers are paying outstanding invoices. This increases operating cash flow relative to net income.
+Increase in A/R
+Customers owe the company more money. Some recorded revenue has not yet been collected in cash.
+---
+On the statement of cash flows, why is deferred revenue listed under money going out?
+
+Deferred Revenue appears under Operating Activities on the Statement of Cash Flows because changes in deferred revenue affect 
+the difference between reported net income and actual cash received.
+
+The important distinction is that a decrease in deferred revenue is subtracted from cash flow, but that does not necessarily 
+mean the company paid money out.
+
+Here is the rule for Deferred Revenue under the indirect method of preparing the Statement of Cash Flows:
+Change in Deferred Revenue		Cash Flow Adjustment
+--------------------------      --------------------
+Deferred Revenue increases		Add to operating cash flow (+)
+Deferred Revenue decreases		Subtract from operating cash flow (-)
+---
+Common Stock is an Equity account on the Balance Sheet that represents the ownership investment shareholders make in a 
+corporation when they purchase shares of the company's stock. In simpler terms, Common Stock represents the portion of a 
+corporation's ownership that has been issued to shareholders.
+
+
 
 
 
