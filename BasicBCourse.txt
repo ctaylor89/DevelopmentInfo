@@ -2091,6 +2091,97 @@ Deferred Revenue decreases		Subtract from operating cash flow (-)
 Common Stock is an Equity account on the Balance Sheet that represents the ownership investment shareholders make in a 
 corporation when they purchase shares of the company's stock. In simpler terms, Common Stock represents the portion of a 
 corporation's ownership that has been issued to shareholders.
+-------------------------------------------------------------------
+We use the ratios to understand a business's liquidity, efficiency, solvency, and profitability. Then we can use those metrics 
+to compare:
+	• The performance of the business across its history.
+	• The business to other businesses in its sector or industry.
+	• The actual performance of the business with its goals.
+	• The business to industry standards.
+We can also assess trends over time by using the income statement.
+
+Being able to analyze financial documents and use them to effectively assess the performance of a business helps you better 
+serve your clients. In addition to looking at the values on the balance sheet, we can use several financial ratios to analyze 
+financial statements. Financial ratios showcase a relationship between two or more numbers that are taken from the financial 
+statements.
+
+So, what are the benefits of using financial ratios to analyze a business. Ratios let you compare:
+	• The averages for the industry in which the business operates.
+	• Ratios of other businesses in the industry.
+	• Previous year ratios.
+	• Planned ratio thresholds for current and future years.
+
+Ratios can also be used to analyze various metrics including:
+• Liquidity, which is the ability to pay down current liabilities, typically expressed as a ratio or percentage.
+• Efficiency, which is how effectively a business is doing something over a given period of time. It can be measured for a 
+  number of different aspects of the business.
+• Solvency, which is a business’s ability to pay long-term debt.
+• Insolvency, which measures when a business is at risk of being unable to pay its debts as they come due.
+
+Each financial statement provides unique insights into various metrics.
+
+The balance sheet metrics for liquidity are:
+Current ratio and Cash ratio.
+
+For efficiency, the balance sheet metric is:
+Accounts payable turnover ratio and Accounts receivable turnover ratio.
+
+For solvency, the balance sheet metrics are:
+Debt to equity and Debt to asset.
+---
+Current ratio = Current assets / Current liabilities. 
+
+Liquidity—current ratio
+The current ratio is a simple way to understand if a business has enough current assets to cover its immediate debts.
+A current ratio greater than 1 signifies a healthy financial position, while a current ratio less than1 could indicate trouble 
+meeting short-term obligations.
+
+Banks use the current ratio to determine a business’s eligibility for a loan.
+
+Current assets are assets that are expected to be converted into cash within one year or the operating cycle of the business, 
+whichever is longer.
+
+A cash ratio and current ratio both measure a company's ability to pay its short-term debts, but they differ in which assets they 
+include in the calculation.
+
+The main difference is that the cash ratio is a much more conservative measure of liquidity than the current ratio.
+Cash ratio assets typically include:
+	- Cash on hand
+	- Checking and savings account balances
+	- Cash equivalents, such as qualifying short-term Treasury bills and money market instruments.
+
+Current assets typically include:
+	- Cash and cash equivalents
+	- Accounts receivable
+	- Inventory
+	- Prepaid expenses
+	- Short-term investments
+
+The current ratio measures overall short-term liquidity, while the cash ratio measures immediate liquidity.
+
+One additional point: A higher ratio is generally better, but an excessively high ratio can also indicate that a company isn't 
+using its assets efficiently. Neither ratio should be evaluated without considering the company's industry and operating cycle.
+
+
+---
+
+
+Current liabilities consist of obligations that are due within one year or the operating cycle.
+
+To improve the current ratio, a business can increase its current assets, reduce current liabilities, or a combination of both. 
+This might involve strategies such as increasing sales, optimizing inventory levels, negotiating better payment terms with 
+suppliers, or refinancing short-term debt.
+
+Liquidity—cash ratio helps assess the ability to pay off immediate creditor obligations.
+	Cash ratio = liquid assets / current liabilities
+	Cash ratio = ($10,000 + $13,000) / $6,000
+
+
+
+
+
+
+
 
 
 
